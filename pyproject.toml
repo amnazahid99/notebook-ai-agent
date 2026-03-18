@@ -1,0 +1,16 @@
+[project]
+name = "notebook-ai-agent"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11.14"
+dependencies = [
+    "fastapi>=0.135.1",
+    "markdown>=3.10.2",
+    "pillow>=12.1.1",
+    "pygments>=2.19.2",
+    "python-multipart>=0.0.22",
+    "reportlab>=4.4.10",
+    "streamlit>=1.55.0",
+    "uvicorn>=0.42.0",
+]
